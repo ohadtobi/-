@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Store Display Lock</string>
+
+    <!-- System service labels & descriptions -->
+    <string name="accessibility_service_label">Store Display Lock - שירות נעילת תצוגה</string>
+    <string name="accessibility_service_description">מוודא שהלקוחות נשארים רק באפליקציות ההדגמה המאושרות ומונע יציאה להגדרות, דפדפן או חנות האפליקציות.</string>
+    <string name="device_admin_label">Store Display Lock - הגנת מנהל מכשיר</string>
+    <string name="device_admin_description">מונע הסרה מקרית של אפליקציית נעילת התצוגה על ידי לקוחות בחנות.</string>
+
+    <!-- Setup Wizard -->
+    <string name="wizard_title">הגדרת נעילת תצוגה לחנות</string>
+    <string name="wizard_subtitle">בצעו את 5 השלבים הבאים פעם אחת כדי לנעול את הטאבלט לתצוגה. כל שלב יהפוך לירוק אוטומטית עם אישורו.</string>
+    <string name="wizard_progress_format">%1$d מתוך %2$d שלבים הושלמו</string>
+    <string name="wizard_status_granted">מאושר</string>
+    <string name="wizard_status_pending">נדרש אישור</string>
+    <string name="wizard_action_open">פתח הגדרה</string>
+    <string name="wizard_action_done">הושלם</string>
+    <string name="wizard_activate_lock_button">הפעל נעילה</string>
+    <string name="wizard_activate_lock_hint">השלימו את כל השלבים כדי להפעיל את מצב הקיוסק</string>
+    <string name="wizard_return_to_admin_button">חזרה לתפריט מנהל</string>
+
+    <string name="perm_home_title">1. הגדרת אפליקציית בית ברירת מחדל</string>
+    <string name="perm_home_desc">בחרו ב־Store Display Lock כאפליקציית הבית (Launcher) כדי שלחיצה על כפתור הבית תחזיר תמיד לתצוגת החנות.</string>
+    <string name="perm_accessibility_title">2. הפעלת שירות הנגישות</string>
+    <string name="perm_accessibility_desc">מאפשר חסימה מיידית של פתיחת הגדרות, חנות Google Play, דפדפנים ויישומים לא מאושרים.</string>
+    <string name="perm_overlay_title">3. הרשאת הצגה מעל אפליקציות</string>
+    <string name="perm_overlay_desc">מציב שכבת חסימה שקופה בקצה העליון של המסך כדי למנוע משיכת וילון ההתראות וההגדרות המהירות.</string>
+    <string name="perm_admin_title">4. הפעלת מנהל מכשיר (Device Admin)</string>
+    <string name="perm_admin_desc">מונע הסרה של אפליקציית הנעילה מהטאבלט ללא הזנת קוד המנהל.</string>
+    <string name="perm_battery_title">5. החרגה מאופטימיזציית סוללה</string>
+    <string name="perm_battery_desc">מוודא שהמערכת לא תעצור את שירות הנגישות ושמירת הזמן ברקע כשהטאבלט עובד שעות ארוכות.</string>
+
+    <!-- Launcher Screen -->
+    <string name="launcher_header_title">עמדת תצוגה אינטראקטיבית</string>
+    <string name="launcher_header_subtitle">בחרו אפליקציה להתנסות</string>
+    <string name="launcher_badge_locked">מצב תצוגה מוגן</string>
+    <string name="launcher_empty_title">אין אפליקציות זמינות להצגה</string>
+    <string name="launcher_empty_desc">הוסיפו את שמות החבילות של אפליקציות ההדגמה בקובץ KioskConfig.kt והתקינו אותן על הטאבלט.</string>
+    <string name="launcher_app_open_hint">לחצו לפתיחה</string>
+    <string name="launcher_launch_error">לא ניתן לפתוח את האפליקציה המבוקשת.</string>
+
+    <!-- Admin Pause Banner -->
+    <string name="admin_pause_banner_title">מצב תחזוקה למנהל פעיל</string>
+    <string name="admin_pause_banner_countdown">הנעילה תחזור אוטומטית בעוד %1$s</string>
+    <string name="admin_pause_resume_now">חזור לנעילה עכשיו</string>
+    <string name="admin_pause_open_menu">תפריט מנהל</string>
+
+    <!-- Tamper Gate -->
+    <string name="tamper_gate_title">נדרש אימות מנהל</string>
+    <string name="tamper_gate_desc">זוהתה הסרה של אחת מהרשאות הנעילה. יש להזין קוד מנהל כדי לגשת לאשף ההרשאות.</string>
+    <string name="tamper_gate_button">הזן קוד מנהל</string>
+
+    <!-- Hidden Admin Tap Target & PIN Dialog -->
+    <string name="cd_admin_secret_corner">אזור גישת מנהל</string>
+    <string name="pin_dialog_title">גישת מנהל חנות</string>
+    <string name="pin_dialog_subtitle">הזינו קוד בן 6 ספרות</string>
+    <string name="pin_dialog_wrong">קוד שגוי. נותרו %1$d ניסיונות.</string>
+    <string name="pin_dialog_locked_out">נסיונות רבים מדי. המתינו %1$d שניות.</string>
+    <string name="pin_dialog_cancel">ביטול</string>
+    <string name="pin_dialog_backspace">מחיקה</string>
+    <string name="pin_dialog_clear">נקה</string>
+
+    <!-- Admin Menu Dialog -->
+    <string name="admin_menu_title">תפריט מנהל</string>
+    <string name="admin_menu_subtitle">בחרו פעולת תחזוקה לטאבלט</string>
+    <string name="admin_option_pause_title">פתח הגדרות לזמן קצר</string>
+    <string name="admin_option_pause_desc">משהה את הנעילה ואת חסימת המסך ל־%1$d דקות ומחזיר את הנעילה אוטומטית.</string>
+    <string name="admin_option_check_perms_title">בדוק הרשאות</string>
+    <string name="admin_option_check_perms_desc">פותח את רשימת 5 ההרשאות לבדיקה ותיקון מהיר.</string>
+    <string name="admin_option_remove_lock_title">הסר נעילה</string>
+    <string name="admin_option_remove_lock_desc">מבטל הגנת מנהל מכשיר, עוצר אכיפה ומפנה למסך בחירת אפליקציית הבית להסרת האפליקציה.</string>
+    <string name="admin_menu_close">סגור וחזור לתצוגה</string>
+
+    <!-- Removal Instructions Dialog -->
+    <string name="remove_dialog_title">הנעילה הוסרה בהצלחה</string>
+    <string name="remove_dialog_steps">כדי להסיר את האפליקציה לחלוטין מהטאבלט:\n\n1. בחרו במסך הבא באפליקציית הבית המקורית של הטאבלט (לא Store Display Lock).\n2. היכנסו להגדרות המערכת ← אפליקציות ← Store Display Lock.\n3. לחצו על \"הסר התקנה\" (Uninstall).</string>
+    <string name="remove_dialog_open_home_settings">פתח בחירת אפליקציית בית</string>
+    <string name="remove_dialog_close">סגור</string>
+</resources>

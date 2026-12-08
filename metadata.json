@@ -1,0 +1,6 @@
+{
+  "name": "Store Display Lock",
+  "description": "אפליקציית קיוסק בעברית לנעילת טאבלטים בתצוגת חנות ללא Device Owner",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
